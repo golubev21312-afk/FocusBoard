@@ -1,0 +1,54 @@
+# ─── Go ───────────────────────────────────────────────
+# Compiled binaries
+/focusboard
+/server
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+
+# Go build cache
+/vendor/
+
+# ─── Environment ──────────────────────────────────────
+.env
+.env.local
+.env.*.local
+
+# ─── Node / Frontend ──────────────────────────────────
+node_modules/
+frontend/dist/
+frontend/.vite/
+frontend/coverage/
+*.tsbuildinfo
+
+# ─── Python / Analytics ───────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+analytics/venv/
+analytics/.venv/
+venv/
+.venv/
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+*.pyc
+
+# ─── OS ───────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ─── IDE ──────────────────────────────────────────────
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
